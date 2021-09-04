@@ -26,6 +26,20 @@ nc -lvp 4000
 
 ### ### TagStreamCustomFormat: XML
 ```
-{"id":24108,"tag_id":"100008020200000100000189","discovery_time":"2021-05-30T17:07:46.758+03:00","antenna":3,"created_at":"2021-05-30T17:07:52.601261+03:00","raceid":0,"lap_number":0},
-{"id":24107,"tag_id":"100008020200000100000605","discovery_time":"2021-05-30T16:23:18.019+03:00","antenna":1,"created_at":"2021-05-30T16:23:26.455289+03:00","raceid":0,"lap_number":0},
+<Alien-RFID-Tag>
+  <TagID>1000 0802 0200 0001 0000 0796</TagID>
+  <DiscoveryTime>2021/05/16 12:00:34.730</DiscoveryTime>
+  <LastSeenTime>2021/05/16 12:00:34.730</LastSeenTime>
+  <Antenna>2</Antenna>
+  <ReadCount>1</ReadCount>
+  <Protocol>2</Protocol>
+</Alien-RFID-Tag>
+<Alien-RFID-Tag>
+  <TagID>1000 0802 0200 0001 0000 0796</TagID>
+  <DiscoveryTime>2021/05/16 12:00:34.823</DiscoveryTime>
+  <LastSeenTime>2021/05/16 12:00:34.823</LastSeenTime>
+  <Antenna>3</Antenna>
+  <ReadCount>1</ReadCount>
+  <Protocol>2</Protocol>
+</Alien-RFID-Tag>
 ```
