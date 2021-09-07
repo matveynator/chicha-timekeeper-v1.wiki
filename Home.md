@@ -10,7 +10,7 @@ TagStreamCustomFormat (Custom): %k, ${MSEC1}, %a
 
 ### проверить приходит ли что нибудь на 4000 порт:
 ```
-nc -lvp 4000
+socat - TCP-LISTEN:4000,fork,reuseaddr
 ```
 
 ### TagStreamCustomFormat (Custom): %k, ${MSEC1}, %a
