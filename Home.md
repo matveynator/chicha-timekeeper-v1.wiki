@@ -9,9 +9,13 @@ TagStreamCustomFormat (Custom): %k, ${MSEC1}, %a
 ```
 
 ### проверить приходит ли что нибудь на 4000 порт "apt-get install nc socat"
+### Linux:
 ```
 socat - TCP-LISTEN:4000,fork,reuseaddr 
 nc -lvp 4000
+```
+### MAC OS X:
+```
 nc -l 0.0.0.0 4000
 ```
 
